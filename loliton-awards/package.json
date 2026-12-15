@@ -2,12 +2,7 @@
   "name": "loliton-awards",
   "version": "1.0.0",
   "private": true,
-  "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
-  },
+  "scripts": {"dev": "next dev", "build": "next build", "start": "next start", "lint": "next lint"},
   "dependencies": {
     "@supabase/supabase-js": "^2.49.1",
     "jose": "^5.9.6",
